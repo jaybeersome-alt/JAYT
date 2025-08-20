@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Upload</title>
+</head>
+<body>
+  <h1>Upload Video</h1>
+  <form id="uploadForm" enctype="multipart/form-data">
+    <input type="text" name="title" placeholder="Title" required><br>
+    <select name="type">
+      <option value="video">Video</option>
+      <option value="short">Short</option>
+    </select><br>
+    <input type="file" name="video" accept="video/*" required><br>
+    <button type="submit">Upload</button>
+  </form>
+
+  <div id="result"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>
